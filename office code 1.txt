@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kumar & Sons - Premium Real Estate Services</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 1.5rem 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+
+        .logo p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500"><defs><linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:%234a90e2"/><stop offset="100%" style="stop-color:%2387ceeb"/></linearGradient></defs><rect fill="url(%23sky)" width="1200" height="500"/><g opacity="0.2"><rect fill="%23fff" x="0" y="0" width="1200" height="500"/></g><rect fill="%23333" x="80" y="200" width="90" height="300"/><rect fill="%23444" x="86" y="210" width="18" height="20"/><rect fill="%23444" x="110" y="210" width="18" height="20"/><rect fill="%23444" x="134" y="210" width="18" height="20"/><rect fill="%23444" x="86" y="240" width="18" height="20"/><rect fill="%23444" x="110" y="240" width="18" height="20"/><rect fill="%23444" x="134" y="240" width="18" height="20"/><rect fill="%23444" x="86" y="270" width="18" height="20"/><rect fill="%23444" x="110" y="270" width="18" height="20"/><rect fill="%23444" x="134" y="270" width="18" height="20"/><rect fill="%23444" x="86" y="300" width="18" height="20"/><rect fill="%23444" x="110" y="300" width="18" height="20"/><rect fill="%23444" x="134" y="300" width="18" height="20"/><rect fill="%23555" x="200" y="150" width="110" height="350"/><rect fill="%23666" x="210" y="165" width="22" height="25"/><rect fill="%23666" x="240" y="165" width="22" height="25"/><rect fill="%23666" x="270" y="165" width="22" height="25"/><rect fill="%23666" x="210" y="200" width="22" height="25"/><rect fill="%23666" x="240" y="200" width="22" height="25"/><rect fill="%23666" x="270" y="200" width="22" height="25"/><rect fill="%23666" x="210" y="235" width="22" height="25"/><rect fill="%23666" x="240" y="235" width="22" height="25"/><rect fill="%23666" x="270" y="235" width="22" height="25"/><rect fill="%23666" x="210" y="270" width="22" height="25"/><rect fill="%23666" x="240" y="270" width="22" height="25"/><rect fill="%23666" x="270" y="270" width="22" height="25"/><polygon fill="%23444" points="340,120 500,120 500,500 340,500"/><rect fill="%23555" x="355" y="140" width="25" height="30"/><rect fill="%23555" x="390" y="140" width="25" height="30"/><rect fill="%23555" x="425" y="140" width="25" height="30"/><rect fill="%23555" x="460" y="140" width="25" height="30"/><rect fill="%23555" x="355" y="180" width="25" height="30"/><rect fill="%23555" x="390" y="180" width="25" height="30"/><rect fill="%23555" x="425" y="180" width="25" height="30"/><rect fill="%23555" x="460" y="180" width="25" height="30"/><rect fill="%23555" x="355" y="220" width="25" height="30"/><rect fill="%23555" x="390" y="220" width="25" height="30"/><rect fill="%23555" x="425" y="220" width="25" height="30"/><rect fill="%23555" x="460" y="220" width="25" height="30"/><rect fill="%23555" x="355" y="260" width="25" height="30"/><rect fill="%23555" x="390" y="260" width="25" height="30"/><rect fill="%23555" x="425" y="260" width="25" height="30"/><rect fill="%23555" x="460" y="260" width="25" height="30"/><polygon fill="%23222" points="540,100 720,100 720,500 540,500"/><rect fill="%23333" x="560" y="120" width="30" height="35"/><rect fill="%23333" x="600" y="120" width="30" height="35"/><rect fill="%23333" x="640" y="120" width="30" height="35"/><rect fill="%23333" x="680" y="120" width="30" height="35"/><rect fill="%23333" x="560" y="165" width="30" height="35"/><rect fill="%23333" x="600" y="165" width="30" height="35"/><rect fill="%23333" x="640" y="165" width="30" height="35"/><rect fill="%23333" x="680" y="165" width="30" height="35"/><rect fill="%23333" x="560" y="210" width="30" height="35"/><rect fill="%23333" x="600" y="210" width="30" height="35"/><rect fill="%23333" x="640" y="210" width="30" height="35"/><rect fill="%23333" x="680" y="210" width="30" height="35"/><rect fill="%23111" x="760" y="180" width="100" height="320"/><rect fill="%23222" x="770" y="195" width="20" height="25"/><rect fill="%23222" x="795" y="195" width="20" height="25"/><rect fill="%23222" x="820" y="195" width="20" height="25"/><rect fill="%23222" x="845" y="195" width="20" height="25"/><rect fill="%23222" x="770" y="230" width="20" height="25"/><rect fill="%23222" x="795" y="230" width="20" height="25"/><rect fill="%23222" x="820" y="230" width="20" height="25"/><rect fill="%23222" x="845" y="230" width="20" height="25"/><rect fill="%23222" x="770" y="265" width="20" height="25"/><rect fill="%23222" x="795" y="265" width="20" height="25"/><rect fill="%23222" x="820" y="265" width="20" height="25"/><rect fill="%23222" x="845" y="265" width="20" height="25"/><polygon fill="%23333" points="900,140 1050,140 1050,500 900,500"/><rect fill="%23444" x="915" y="160" width="28" height="32"/><rect fill="%23444" x="950" y="160" width="28" height="32"/><rect fill="%23444" x="985" y="160" width="28" height="32"/><rect fill="%23444" x="1020" y="160" width="28" height="32"/><rect fill="%23444" x="915" y="200" width="28" height="32"/><rect fill="%23444" x="950" y="200" width="28" height="32"/><rect fill="%23444" x="985" y="200" width="28" height="32"/><rect fill="%23444" x="1020" y="200" width="28" height="32"/><rect fill="%23444" x="915" y="240" width="28" height="32"/><rect fill="%23444" x="950" y="240" width="28" height="32"/><rect fill="%23444" x="985" y="240" width="28" height="32"/><rect fill="%23444" x="1020" y="240" width="28" height="32"/><rect fill="%23555" x="1080" y="220" width="80" height="280"/><rect fill="%23666" x="1090" y="235" width="18" height="22"/><rect fill="%23666" x="1115" y="235" width="18" height="22"/><rect fill="%23666" x="1140" y="235" width="18" height="22"/><rect fill="%23666" x="1090" y="265" width="18" height="22"/><rect fill="%23666" x="1115" y="265" width="18" height="22"/><rect fill="%23666" x="1140" y="265" width="18" height="22"/><rect fill="%23666" x="1090" y="295" width="18" height="22"/><rect fill="%23666" x="1115" y="295" width="18" height="22"/><rect fill="%23666" x="1140" y="295" width="18" height="22"/><rect fill="%2366aa66" x="0" y="500" width="1200" height="0" stroke="%2344aa44" stroke-width="2"/></g></svg>');
+            background-size: cover;
+            background-position: center;
+            padding: 8rem 0;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+            margin-bottom: 2rem;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-box {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem 2rem;
+            border-radius: 10px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .stat-box h3 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-box p {
+            font-size: 1rem;
+        }
+
+        .services {
+            padding: 5rem 0;
+            background: #f8f9fa;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            color: #1e3c72;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 3rem;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border-top: 4px solid #2a5298;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+
+        .service-card .icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            color: #2a5298;
+            margin-bottom: 1rem;
+            font-size: 1.6rem;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .team {
+            padding: 5rem 0;
+            background: white;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .team-member {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 15px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 2px solid #e9ecef;
+        }
+
+        .team-member:hover {
+            transform: scale(1.03);
+            box-shadow: 0 12px 32px rgba(0,0,0,0.15);
+        }
+
+        .member-icon {
+            width: 130px;
+            height: 130px;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            border-radius: 50%;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.5rem;
+            color: white;
+            box-shadow: 0 6px 16px rgba(30,60,114,0.3);
+        }
+
+        .team-member h3 {
+            font-size: 2rem;
+            color: #1e3c72;
+            margin-bottom: 0.5rem;
+            text-align: center;
+        }
+
+        .team-member .role {
+            color: #2a5298;
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .team-member .bio {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-top: 1rem;
+            border-left: 4px solid #2a5298;
+        }
+
+        .contact-item {
+            margin: 0.8rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .contact-item a {
+            color: #2a5298;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .contact-item a:hover {
+            color: #1e3c72;
+        }
+
+        .contact-section {
+            padding: 5rem 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .form-container {
+            max-width: 700px;
+            margin: 3rem auto 0;
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.9rem;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #2a5298;
+            box-shadow: 0 0 0 3px rgba(42,82,152,0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 1rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(30,60,114,0.3);
+        }
+
+        .cta {
+            background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .cta p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-buttons {
+            margin-top: 2rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1.2rem 2.5rem;
+            background: white;
+            color: #1e3c72;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+
+        .btn:hover {
+            background: #f0f4f8;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+        }
+
+        .footer {
+            background: #1e3c72;
+            color: white;
+            padding: 3rem 0 1.5rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            line-height: 2;
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                text-align: center;
+            }
+
+            nav {
+                width: 100%;
+                justify-content: center;
+                margin-top: 1rem;
+            }
+
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+
+            .logo h1 {
+                font-size: 2rem;
+            }
+
+            .hero-stats {
+                gap: 1.5rem;
+            }
+
+            .stat-box {
+                padding: 1rem 1.5rem;
+            }
+
+            .form-container {
+                padding: 2rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Kumar & Sons</h1>
+                    <p>Your Trusted Real Estate Partner Since 1990</p>
+                </div>
+                <nav>
+                    <a href="#services">Services</a>
+                    <a href="#team">Our Team</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Find Your Perfect Property</h2>
+            <p>Decades of Experience, Generations of Trust</p>
+            <div class="hero-stats">
+                <div class="stat-box">
+                    <h3>30+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-box">
+                    <h3>500+</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-box">
+                    <h3>1000+</h3>
+                    <p>Properties Sold</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive real estate solutions tailored to your needs</p>
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="icon">🏘️</div>
+                    <h3>Residential Sales</h3>
+                    <p>Discover your dream home from our extensive portfolio of residential properties. From modern apartments to luxury villas, we offer properties that match your lifestyle and budget.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🏢</div>
+                    <h3>Commercial Properties</h3>
+                    <p>Invest in prime commercial real estate. We specialize in office spaces, retail shops, and business complexes strategically located in high-growth areas.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🏗️</div>
+                    <h3>Land & Plots</h3>
+                    <p>Build your future on solid ground. Agricultural, residential, and commercial plots available across prime locations with clear titles and proper documentation.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">💼</div>
+                    <h3>Property Consulting</h3>
+                    <p>Expert guidance on property investments, market analysis, portfolio management, and strategic real estate planning to maximize your returns.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">📝</div>
+                    <h3>Documentation Support</h3>
+                    <p>Complete assistance with legal paperwork, registration, title verification, and all property-related documentation for hassle-free transactions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🔑</div>
+                    <h3>Rental Services</h3>
+                    <p>Find the perfect rental property or secure reliable tenants for your property with our comprehensive rental management services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="team">
+        <div class="container">
+            <h2 class="section-title">Meet Our Team</h2>
+            <p class="section-subtitle">Two generations of expertise working together for you</p>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-icon">👨‍💼</div>
+                    <h3>Mr. Japan Kumar</h3>
+                    <p class="role">Founder & Senior Partner</p>
+                    <p class="bio">With over 30 years of experience in the real estate industry, Mr. Japan Kumar has established Kumar & Sons as a trusted and respected name. His deep market knowledge, integrity, and commitment to client satisfaction have helped countless families and businesses find their ideal properties.</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span>📞</span>
+                            <a href="tel:9316904679">+91 93169 04679</a>
+                        </div>
+                        <div class="contact-item">
+                            <span>✉️</span>
+                            <a href="mailto:jappankumar91@gmail.com">jappankumar91@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-icon">👨‍💼</div>
+                    <h3>Mr. Amarjot Kumar</h3>
+                    <p class="role">Managing Partner</p>
+                    <p class="bio">Bringing fresh perspectives and innovative approaches to the business, Mr. Amarjot Kumar combines traditional values with modern marketing strategies and technology. His dedication to understanding client needs and leveraging digital platforms ensures exceptional service in today's dynamic real estate market.</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span>📞</span>
+                            <a href="tel:8284882609">+91 82848 82609</a>
+                        </div>
+                        <div class="contact-item">
+                            <span>✉️</span>
+                            <a href="mailto:Amarjotmehan5@icloud.com">Amarjotmehan5@icloud.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">We'd love to hear from you. Fill out the form below and we'll get back to you shortly.</p>
+            <div class="form-container">
+                <div id="formMessage" style="display:none; padding: 1rem; margin-bottom: 1rem; border-radius: 8px;"></div>
+                <div id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="propertyType">Property Interest</label>
+                        <select id="propertyType" name="propertyType">
+                            <option value="">Select Property Type</option>
+                            <option value="residential">Residential</option>
+                            <option value="commercial">Commercial</option>
+                            <option value="land">Land & Plots</option>
+                            <option value="rental">Rental</option>
+                            <option value="consultation">Consultation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required placeholder="Tell us about your requirements..."></textarea>
+                    </div>
+                    <button type="button" class="submit-btn" onclick="submitForm()">Send Message</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Find Your Dream Property?</h2>
+            <p>Contact us today and let our experienced team guide you through every step of your real estate journey</p>
+            <div class="cta-buttons">
+                <a href="tel:9316904679" class="btn">📞 Call Mr. Japan Kumar</a>
+                <a href="tel:8284882609" class="btn">📞 Call Mr. Amarjot Kumar</a>
+                <a href="mailto:Amarjotmehan5@icloud.com" class="btn">✉️ Email Us</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kumar & Sons</h3>
+                    <p>Your trusted partner
